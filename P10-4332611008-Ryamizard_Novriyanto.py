@@ -42,4 +42,4 @@ while True:
     elif pilihan == "0":
         break
     else:
-        print("Pilihan tidak valid.")
+        print("Pilihan tidak valid.")# Fitur cek integritas memakai SHA-256
